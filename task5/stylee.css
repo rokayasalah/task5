@@ -1,0 +1,156 @@
+*{margin: 0%;padding: 0%;box-sizing: border-box;font-family: "Poppins";}
+.w-100{width: 100%;}
+.w-30{width: 30%;}
+.w-32{width: 32%;}
+.w-20{width: 20%;}
+.w-50{width: 50%;}
+.w-60{width: 60%;}
+.w-15{width: 15%;}
+.w-5{width: 5%;}
+.w-8{width: 8%;}
+.height-100{height: 100%;}
+.height-30rem{height: 30rem;}
+.height-20rem{height: 20rem;}
+.height-fit{height: fit-content;}
+.d-flex{display: flex;}
+.padding-1{padding: 1%;}
+.padding-2{padding: 2%;}
+.padding-t-r{padding: 1% 4%;}
+.jcontent-around{justify-content: space-around;}
+.logo img{width: 9%;padding: 1%;}
+.logo h2{font-weight:500 ;}
+.jcontent-center{justify-content: center;}
+.jcontent-between{justify-content: space-between;}
+.margin-auto{margin: 0% auto;}
+.margin-top3{margin-top: 3%;}
+.margin-bottom-2{margin-bottom: 2%;}
+.bg-green{background-color:#00B207;}
+.input{border-radius: 5px;border: 1px solid rgb(227, 226, 226);}
+.color-white{color: rgb(255, 255, 255);}
+.color-gray{color: rgb(152, 150, 150);}
+.color-green{color: #3cf742;}
+.color-genzary{color: #2C742F;}
+.border-raduis{border-radius: 0 5px 5px 0;}
+.border-radius-5{border-radius: 5px;}
+.icons img{width:30% ;}
+.text-align{text-align: center;}
+.font-size-10{font-size: 10px;}
+.line-height{line-height: 1.7;}
+.bg-black{background-color: #333333;}
+.bg-milky{background-color: #F7F7F7;}
+.bg-white{background-color: white;}
+.w-40 {width: 40%;}
+.nav ul{list-style: none;}
+.nav ul li i{vertical-align: middle;}
+.nav ul li a{color: rgb(147, 144, 144); text-decoration: none;font-size:small; }
+.nav li:hover a{color: aliceblue;}
+.w-80{width: 80%;}
+.w-65{width: 65%;}
+.w-33{width: 33%;}
+.height-50{height: 50%;}
+.height-35rem{height: 35rem;}
+.container-65{
+    background-image: url(img/0c993fa1e3446b7d29575d3d991b00a479103bab.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;}
+.container-33 img{width: 100%;height: 48%;}
+.margin-bottom-4{margin-bottom: 4%;}
+.paddind-top { padding-top: 20%;}
+.paddind-top-4{ padding-top: 4%;}
+.paddind-left { padding-left: 8%;}
+.container-65-text h3 {
+    padding-bottom: 5%;
+    font-size: 35px;
+    font-weight: 500;}
+.sale-30{
+    padding-left: 2%;
+    border-left: 2px solid #84D187;}
+.sale-30 button{
+    background-color: #FF8A00;
+    padding: .5% 2%;
+    color: aliceblue;
+    border:1px solid #FF8A00;
+    border-radius: 3px;
+    font-size: large;}
+.bu-shopnow{
+     margin-top: 7%;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+}
+.bu-shopnow a{
+     margin-right: 7%;
+    font-size:15px;}
+.w-22{width: 22%;}
+.dash{ box-shadow: 1px 1px 1px 1px  rgb(238, 233, 233);}
+.dash-icon img{width: 70%;}
+.font-size-30{font-size: 30px;}
+.font-weight-600{font-weight: 600;}
+.font-weight-400{font-weight: 400;}
+.text-decoration{text-decoration: none;}
+.margin-top-1{margin-top: 1%;}
+.w-15{width: 15;}
+.flex-wrap{flex-wrap: wrap;}
+.PopularCategories-items div{
+    margin-top: 1.5%;;
+    border-radius: 6px;
+    padding-bottom: 1%;
+    border: 1px solid rgb(236, 233, 233);}
+.PopularCategories-items-div:hover {
+    color: #0a910e;
+    border: 1px solid rgb(8, 152, 28);}
+.PopularProducts-item1 img{width: 90%;}
+.img-sale-50 img{width: 80%;}
+.bg-red{background-color: #f93021;}
+.bg-blue{background-color: #2388FF;}
+.bg-gray{background-color: #f3f0f0;}
+.border{border: 1px solid rgb(229, 227, 227);} 
+.margin-left-4{margin-left: 4%;}
+.d-inline{display: inline;}
+.text-align-left{text-align: left;}
+.border-raduis-50{border-radius: 50%;}
+.PopularProducts-item1:hover{border: 1px solid #2ce132;}
+.PopularProducts-item1:hover .PopularProducts-icons{background-color: #2ce132;}
+.Sale-of-theMonth{background-image: url(img/Rectangle\ 54\ \(2\).png);background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        border-radius: 5px;}
+.Low-Fat-Meat{background-image: url(img/Rectangle\ 54\ \(1\).png);background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;border-radius: 5px;}
+.Fresh-Fruit{background-image: url(img/Rectangle\ 54.png);background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;border-radius: 5px;}
+    .color-orange{color: #FF8A00;}
+    .color-yollow{color: #FCC900;}
+    .border-green{border:2px solid #00B207;}
+    .border-radius-30{border-radius: 30px;}
+    .w-calc{width: calc(100%/3);}
+    .bg-white{background-color: white;}
+    .bg-genzary{background-color: rgb(30, 163, 57);}
+    .paddind-bottom-4{padding-bottom: 4%;}
+    .summersale-37off{background-image: url(img/736ac341802327b2806c879e76b9b8612d16e984.jpg);background-size: cover;
+        background-position: center;
+        border-radius: 5px;}
+        .font-size-16{font-size: 14px;}
+        .font-weight-200{font-weight: 200;}
+        .height-70{height: 70%;}
+        .border-radius-top{border-radius: 5px 5px 0 0}
+        .position-relative{position: relative;}
+        .position-absolute{position: absolute; top: 55%; left: 8%;}
+        .position-absolute-1{position: absolute;top: 20%; left: 7%;}
+        .border-radius-20{border-radius: 20px;}
+        .border-top{border-top: 1px solid rgb(99, 96, 96);}
+        .border-bottom{border-bottom: 2px solid rgb(26, 154, 35);}
+        .bg-darkblack{background-color: #000000;}
+        .w-calc6{width: calc(100%/6);}
+        .border-right{border-right: 1px solid rgb(222, 219, 219);}
+        .position-absolute-Popular-Products{position: absolute; top: 5%; right: 5%;}
+        .d-flex-column{flex-direction: column ;}
+        
+
+       
+  
+       
+ 
+
